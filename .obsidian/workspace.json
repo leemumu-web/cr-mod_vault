@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "未命名.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -183,8 +183,10 @@
   },
   "active": "cacbc49ca508ede2",
   "lastOpenFiles": [
-    "未命名 1.md",
+    "未命名 2.md",
+    "未命名",
     "未命名.md",
+    "未命名 1.md",
     "新建 BMP 图像.bmp",
     "git.txt",
     "新建 文本文档.txt",
